@@ -20,7 +20,7 @@ const desktopNav = [
     id: 3,
     name: "Step 3",
     desc: "Add-ons",
-    link: "#",
+    link: "/add-ons",
   },
   {
     id: 4,
@@ -65,16 +65,16 @@ const Wrapper = ({ children }: { children: React.ReactNode }) => {
 
       {/* Main Wrapper */}
       <div
-        className="bg-white  
-  w-[88vw] sm:w-[80vw]  lg:w-[60vw] 
-min-h-[35vh] md:max-h-[80vh]
-  rounded-xl shadow-lg relative max-sm:-top-20 z-10 
+        className="bg-white
+  w-[88vw] sm:w-[80vw]  lg:w-[70vw] 
+min-h-[35vh]
+  rounded-xl shadow-lg relative   z-10 
   p-4 md:p-5 "
       >
         <section className="flex w-full h-full gap-6">
           {/* Sidebar */}
           <div className="hidden md:block relative rounded-lg overflow-hidden w-62 shrink-0 h-full">
-            <img src={BgDesktop} className="h-100 w-full object-cover" />
+            <img src={BgDesktop} className="h-100   w-full object-cover" />
 
             <div className="absolute top-10 left-6 flex flex-col gap-6">
               {desktopNav.map((n, idx) => {
@@ -108,7 +108,7 @@ min-h-[35vh] md:max-h-[80vh]
           {/* Content */}
           <div className="flex-1 flex flex-col justify-between relative ">
             {/* MAIN CONTENT */}
-            <div className="py-4 flex flex-col h-full mx-auto relative   ">
+            <div className="py-0 flex flex-col h-full   relative lg:p-5   ">
               {children} {/* Desktop Button */}
               {!isHome && (
                 <div className="hidden md:flex justify-between absolute bottom-0 right-0 w-full">

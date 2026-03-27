@@ -4,7 +4,7 @@ const PersonalInfoForm = () => {
   return (
     <Wrapper>
       <div>
-        <p className="text-blue-900 font-semibold text-2xl lg:text-3xl">
+        <p className="text-blue-900 font-semibold text-xl lg:text-3xl">
           Personal Info
         </p>
         <p className="text-sm text-gray-400 mt-2">
